@@ -1,0 +1,1 @@
+* [Galnet News Spreadsheet](https://docs.google.com/spreadsheets/d/1Dkj4fBXN3GEUrnJJtkStrNlaDtiFPhUDkqisp67PZ_w/edit?usp=sharing)
